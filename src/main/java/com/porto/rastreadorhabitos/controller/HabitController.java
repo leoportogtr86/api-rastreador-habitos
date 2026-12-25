@@ -30,7 +30,7 @@ public class HabitController {
     }
 
     @PutMapping("/{id}")
-    public Habit updateHabit(@PathVariable Long id, Habit habitDetails) {
+    public Habit updateHabit(@PathVariable Long id, @RequestBody Habit habitDetails) {
         return habitService.updateHabit(id, habitDetails);
     }
 
